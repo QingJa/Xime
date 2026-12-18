@@ -1,0 +1,22 @@
+{
+  "id": "com.kingzcheung.xime.plugin.personal_language_analytics",
+  "name": "个人语言习惯分析",
+  "icon": "榜",
+  "description": "分别查看常用词语和短句的排名、次数与占比。默认暂停，开启后在本机保存词句和次数，可随时清空。",
+  "version": "1.0.0",
+  "type": "tool",
+  "entry": "main.js",
+  "platforms": ["android"],
+  "minHostVersion": "3.0.0",
+  "toolbarButtons": [
+    {
+      "id": "com.kingzcheung.xime.plugin.personal_language_analytics:open",
+      "label": "词句热榜",
+      "action": "open_panel"
+    }
+  ],
+  "capabilities": {
+    "tool": { "display": "passive" },
+    "events": ["text_committed"]
+  }
+}
